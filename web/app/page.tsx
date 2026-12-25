@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Hls from "hls.js";
 import {
   AlertCircle,
@@ -275,7 +276,7 @@ export default function Home() {
     <main className="app-shell">
       <header className="topbar">
         <a className="brand" href="/" aria-label="GigaCast home">
-          <span className="brand-mark"><Signal size={20} strokeWidth={2.6} /></span>
+          <Image className="brand-mark" src="/gigacast.png" alt="" width={34} height={34} priority />
           <span className="brand-word">Giga<span>Cast</span></span>
         </a>
         <div className="topbar-center"><span className="live-dot" /> LIVE CHANNELS <span className="topbar-divider">/</span> GLOBAL STREAMS</div>

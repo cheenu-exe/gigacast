@@ -7,8 +7,9 @@ export const metadata: Metadata = {
   description: "Explore and watch live TV streams from around the world.",
   applicationName: "GigaCast",
   icons: {
-    icon: [{ url: "/favicon.jpg", type: "image/jpeg", sizes: "64x64" }],
-    shortcut: "/favicon.jpg",
+    icon: [{ url: "/gigacast.png", type: "image/png" }],
+    apple: "/gigacast.png",
+    shortcut: "/gigacast.png",
   },
 };
 
